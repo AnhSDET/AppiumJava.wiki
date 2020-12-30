@@ -10,5 +10,12 @@ The Differences are as follows:
 **IOSDriver**: This driver class inherits from AppiumDriver, but it adds in additional functions that are useful in the context of a mobile automation test on iOS devices through Appium. Only use this driver class if you want to start a test on an iOS device or iOS emulator.
 As you can see, the drivers and their names tie in closely with what they do. When it comes to initializing a driver, only use the Android or IOS drivers.
 
+**IOSElement**
+
+public class IOSElement extends MobileElement implements FindsByIosNSPredicate<MobileElement>, FindsByIosClassChain<MobileElement> {
+    public IOSElement() {
+    }
+}
+
 
 [source](https://charithak.wordpress.com/2017/01/10/difference-between-androiddrive-iosdriver-and-appiumdriver/#:~:text=IOSDriver%3A%20This%20driver%20class%20inherits,iOS%20device%20or%20iOS%20emulator.)
