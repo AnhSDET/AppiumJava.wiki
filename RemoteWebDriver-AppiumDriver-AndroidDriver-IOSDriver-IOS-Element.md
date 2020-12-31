@@ -21,3 +21,7 @@ public class IOSElement extends MobileElement implements FindsByIosNSPredicate<M
 
 
 [source](https://charithak.wordpress.com/2017/01/10/difference-between-androiddrive-iosdriver-and-appiumdriver/#:~:text=IOSDriver%3A%20This%20driver%20class%20inherits,iOS%20device%20or%20iOS%20emulator.)
+
+
+### Code example
+`driver = new IOSDriver<IOSElement>(url, capability);`
