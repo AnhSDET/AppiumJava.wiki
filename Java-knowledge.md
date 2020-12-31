@@ -1,0 +1,1 @@
+All essential Java Knowledge for the Automation test
