@@ -5,6 +5,8 @@ The Differences are as follows:
 
 **AppiumDriver**: This driver class inherits from the RemoteWebDriver class, but it adds in additional functions that are useful in the context of a mobile automation test through the Appium server.
 
+=> Please see this [Appium Driver Java Doc](https://javadoc.io/doc/io.appium/java-client/4.1.2/io/appium/java_client/AppiumDriver.html) for more information
+
 **AndroidDriver**: This driver class inherits from AppiumDriver, but it adds in additional functions that are useful in the context of a mobile automation test on Android devices through Appium. Only use this driver class if you want to start a test on an Android device or Android emulator.
 
 **IOSDriver**: This driver class inherits from AppiumDriver, but it adds in additional functions that are useful in the context of a mobile automation test on iOS devices through Appium. Only use this driver class if you want to start a test on an iOS device or iOS emulator.
